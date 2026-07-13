@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Users </title>
+    <link rel="stylesheet" href="index.css">
+
+</head>
+<body> 
+
+    <header>
+        <h1>Recuperatorio Parcial 1, Division 131</h1>
+    </header>
+
+    <main>
+        <h2>Users</h2>
+        <hr>
+            <div class="controles">
+                <div class="filtros">
+                    <label><input type="radio" name="estado" checked> Active</label>
+                    <label><input type="radio" name="estado"> Inactive </label>
+                    <label><input type="radio" name="estado"> All </label>
+                </div>
+            <input type="text" placeholder="Search Users" id="buscador">
+            </div>
+
+            <div class ="botones">
+                <button class="btn-primary"> CREATE </button>
+                <button class="btn-outline"> DEACTIVATE</button>
+                <button class="btn-outline"> RESET PASSWORD </button>
+            </div>
+
+            <div id="users-container"></div>
+            </main>
+            <footer>
+                <p>Mia Padilla Sena</p>
+            </footer> 
+        <script src="index.js"></script>
+</body>
+</html>

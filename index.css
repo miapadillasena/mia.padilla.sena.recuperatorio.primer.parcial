@@ -1,0 +1,162 @@
+:root {
+    --color-primario: #483D8B;
+    --color-gris-oscuro: #dddddd;
+    --color-gris-claro: #fbfbfb;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: sans-serif;
+    font-size: 14px;
+
+}
+
+header {
+    text-align: center;
+    padding: 1rem;
+}
+
+main {
+    max-width: 1200px;
+    margin: 1rem auto; 
+    padding: 1rem; 
+    border: 1px solid var(--color-gris-oscuro);
+    border-radius: 4px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    cursor:pointer; 
+} 
+
+hr {
+    border: none;
+    border-top: 1px solid var(--color-gris-oscuro);
+    margin-bottom: 1rem;
+
+}
+
+.controles {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.75rem;
+    flex-wrap: nowrap;
+
+}
+
+.filtros {
+    display: flex; 
+    gap: 1rem;
+    align-items: center; 
+}
+
+.filtros label {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    cursor: pointer;    
+}
+
+.filtros input[type="radio"] {
+    accent-color: var(--color-primario);
+}
+
+#buscador {
+    border: 1px solid var(--color-gris-oscuro); 
+    padding: 0.4rem 0.75rem;
+    border-radius: 4px; 
+    width: 220px;
+    outline: none; 
+    color: #999; 
+}
+
+.botones {
+    display: flex; 
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.btn-primary {
+    background-color: var(--color-primario);
+    color: white;
+    border: 1px solid var(--color-primario); 
+    padding: 0.4rem 1rem; 
+    cursor: pointer; 
+    border-radius: 2px;
+    font-size: 0.8rem;
+    font-weight: 600;
+} 
+
+.btn-outline {
+    background-color: white;
+    color: var(--color-primario); 
+    border: 1px solid var(--color-primario);
+    padding: 0.4rem 1rem;
+    cursor:pointer; 
+    border-radius: 2px;
+   font-size: 0.8rem;
+   font-weight: 600; 
+} 
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead tr {
+    border-bottom: 1px solid var(--color-gris-oscuro);
+}
+
+th {
+    text-align: left;
+    padding: 0.6rem 0.75rem;
+    color: #333; 
+    font-weight: 600;
+    font-size: 0.85rem;
+}
+
+td {
+    padding: 0.6rem 0.75rem; 
+    border-bottom: 1px solir var(--color-gris-oscuro); 
+    font-size: 0.85rem;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: var(--color-gris-oscuro);
+
+} 
+
+.username {
+    color: var(--color-primario); 
+    font-weight: 500;
+
+}
+
+.user-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    object-fit: cover;
+} 
+
+td:first-child, th:first-child{
+    width: 40px;
+} 
+
+td:nth-child(2), th:nth-child(2) {
+    width: 60px;
+}
+
+footer {
+    text-align: center;
+    padding: 1rem;
+    margin-top: 2rem;
+
+}
